@@ -1,0 +1,8 @@
+{
+  "time": "2026-03-29 14:54:36",
+  "train_path": "E:\\Experimental_related\\Introduction_to_Artificial_Intelligence\\NLP_Project\\data\\train_data.txt",
+  "test_path": "E:\\Experimental_related\\Introduction_to_Artificial_Intelligence\\NLP_Project\\data\\test_data.txt",
+  "model_dir": "E:\\Experimental_related\\Introduction_to_Artificial_Intelligence\\NLP_Project\\models\\demo_model_bow",
+  "model_type": "SVC",
+  "note": "当前版本沿用 CountVectorizer + SVC，属于 Python3 迁移与项目化第一阶段。"
+}
